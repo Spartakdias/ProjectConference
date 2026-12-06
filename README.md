@@ -59,7 +59,7 @@ C:\xampp\php\php.exe database\create_demo_users.php
 | Role | Email | Password |
 |------|-------|----------|
 | Admin | admin@confhub.test | Admin1234 |
-| User | student@confhub.test | Student1234 |
+| User | student1@confhub.test | Student1234 |
 
 Demo accounts are intended for local testing only.
 
